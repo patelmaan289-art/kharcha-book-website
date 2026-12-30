@@ -1,12 +1,17 @@
-import { Wallet } from 'lucide-react'
+import { motion } from 'motion/react'
 
 function App() {
   return (
     <main className="flex min-h-screen w-full items-center justify-center bg-[#f2fbf6] px-4 py-10 sm:px-6">
       <div className="flex max-w-md flex-col items-center text-center">
-        <div className="mb-5 flex h-16 w-16 items-center justify-center rounded-2xl bg-emerald-100 text-emerald-700 shadow-sm sm:h-20 sm:w-20">
-          <Wallet className="h-8 w-8 sm:h-10 sm:w-10" strokeWidth={1.75} aria-hidden="true" />
-        </div>
+        <motion.img
+          src="/kharcha-logo.png"
+          alt="Kharcha Book logo"
+          initial={{ opacity: 0, scale: 0.9, y: 10 }}
+          animate={{ opacity: 1, scale: 1, y: 0 }}
+          transition={{ duration: 0.6, ease: [0.22, 1, 0.36, 1] }}
+          className="mb-5 h-[90px] w-[90px] object-contain drop-shadow-[0_10px_20px_rgba(4,120,87,0.18)] sm:h-[110px] sm:w-[110px]"
+        />
         <h1 className="text-3xl font-bold tracking-tight text-emerald-700 sm:text-5xl">
           Kharcha Book
         </h1>
